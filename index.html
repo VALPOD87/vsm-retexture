@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Переупаковка 3D в фотореализм</title>
+<meta name="claude:search" content="Короткая презентация VALPOD: как готовый 3D-ролик переупаковывается в фотореалистичное видео с сохранением камеры и монтажа. Два сравнения исходник/результат — спокойный облёт вокзалов и динамичный пролёт поезда, плюс что получает проект и как идёт работа. Тёмная страница с бирюзовыми акцентами.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b14;--bg2:#0d1422;--ink:#e9eef5;--mute:#93a0b4;--acc:#33D6F0;--line:#1c2638}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;font-weight:700;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+p{margin:0}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:56px 0 28px}
+.hero .tag{font:500 14px/1 Inter,sans-serif;color:var(--acc);margin-bottom:18px}
+.hero h1{font-size:clamp(32px,5.2vw,56px);max-width:15ch}
+.hero p{margin-top:20px;max-width:62ch;color:var(--mute);font-size:17px}
+.hero p b{color:var(--ink);font-weight:500}
+</style>
+<header class="hero wrap">
+  <div class="tag">VALPOD × ваш 3D-ролик</div>
+  <h1>Ваш 3D-ролик — в кинореализм</h1>
+  <p>Берём готовую 3D-анимацию как есть: <b>камеру, монтаж, тайминг и композицию оставляем</b>, а материалы, свет и воздух переводим в настоящую киносъёмку. Ниже — два шота из вашего ролика: слева исходник, справа наш результат.</p>
+</header>
+
+<style>
+.case{padding:26px 0}
+.case .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:16px}
+.case h2{font-size:clamp(22px,2.8vw,32px)}
+.case .sub{color:var(--mute)}
+.frame{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9;border:1px solid var(--line)}
+.frame video{display:block;width:100%;height:100%;object-fit:cover}
+.lab{position:absolute;top:14px;font:500 13px/1 Inter,sans-serif;padding:8px 12px;border-radius:999px;background:rgba(7,11,20,.72);backdrop-filter:blur(6px)}
+.lab.l{left:14px;color:var(--mute)}
+.lab.r{right:14px;color:var(--acc)}
+.case .note{margin-top:14px;color:var(--mute);max-width:70ch}
+</style>
+<section class="case wrap">
+  <div class="head"><h2>Спокойная камера</h2><span class="sub">Москва, терминал ВСМ · 8 с</span></div>
+  <div class="frame">
+    <video src="moscow.mp4" poster="moscow.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <span class="lab l">3D-исходник</span><span class="lab r">Наш результат</span>
+  </div>
+  <p class="note">Архитектура, камень и стекло, утренний свет и дымка над путями. Облёт камеры и положение зданий — один в один с вашим 3D.</p>
+</section>
+
+<section class="case wrap">
+  <div class="head"><h2>Высокая динамика</h2><span class="sub">Поезд на виадуке · 12 с</span></div>
+  <div class="frame">
+    <video src="train.mp4" poster="train.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <span class="lab l">3D-исходник</span><span class="lab r">Наш результат</span>
+  </div>
+  <p class="note">Лакированный металл, контровой закатный свет, естественный моушн-блюр на пролёте. Сложный пролёт камеры вокруг поезда сохранён целиком.</p>
+</section>
+
+<style>
+.give{background:var(--bg2);margin-top:40px;padding:56px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.give h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.grid div{padding:22px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.grid h3{font-size:18px;margin-bottom:10px;color:var(--acc)}
+.grid p{color:var(--mute);font-size:15.5px}
+</style>
+<section class="give">
+  <div class="wrap">
+    <h2>Что получает проект</h2>
+    <div class="grid">
+      <div><h3>Ваша режиссура</h3><p>Камера, крупности, монтаж и тайминг остаются из вашего 3D. Ничего не пересобираем и не переснимаем.</p></div>
+      <div><h3>Кинореализм</h3><p>Настоящие материалы, свет, атмосфера и оптика — картинка уровня рекламной съёмки, а не рендера.</p></div>
+      <div><h3>Единый лук</h3><p>Один свет, цвет и грейд на весь ролик: шоты монтируются между собой без скачков.</p></div>
+      <div><h3>Ровное движение</h3><p>Чистые 24 кадра в секунду и естественный моушн-блюр — без просадок частоты и рывков.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{padding:56px 0 40px}
+.how h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;counter-reset:s}
+.steps div{border-top:2px solid var(--acc);padding-top:16px}
+.steps h3{font-size:18px;margin-bottom:8px}
+.steps p{color:var(--mute);font-size:15.5px}
+</style>
+<section class="how wrap">
+  <h2>Как работаем</h2>
+  <div class="steps">
+    <div><h3>Тестовый шот</h3><p>Переупаковываем один шот из вашего ролика и показываем результат.</p></div>
+    <div><h3>Утверждаем лук</h3><p>Фиксируем свет, цвет и уровень реализма — дальше весь ролик идёт в нём.</p></div>
+    <div><h3>Весь ролик</h3><p>Переупаковываем остальные шоты, собираем и отдаём готовый мастер.</p></div>
+  </div>
+</section>
+
+<style>
+footer{padding:28px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer b{font-family:Unbounded,sans-serif;color:var(--ink);font-weight:700;letter-spacing:.02em}
+</style>
+<footer class="wrap"><b>VALPOD</b> · AI-видео и монтаж · Валера Подгайный</footer>
+
+</body>
+</html>
